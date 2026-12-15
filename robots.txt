@@ -1,2 +1,30 @@
 User-agent: *
 Allow: /
+# Permitir a todos los buscadores tradicionales (Google, Bing, etc.)
+User-agent: *
+Allow: /
+
+# Permitir explícitamente rastreadores de motores de IA (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Ubicación de tu mapa del sitio
+Sitemap: https://edyvelazquez320/garcia-flores-y-asociados-gestores-y-abogados-tramites-licencia-municipal-en-guadalajara/edit/main/robots.txt-sitemap.xml
